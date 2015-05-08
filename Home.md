@@ -108,8 +108,6 @@ paste
     auto lo
     iface lo inet loopback
 
-:wq
-
 as user
 
     openbox --exit
@@ -793,5 +791,3 @@ google-earth related < not fixed.
 #### Brought to you by:
 
 ![](http://shrani.si/f/1w/129/4XbHQNtV/brontolabs.png "brontolabs")   
-
-[gimmick:theme](amelia)
